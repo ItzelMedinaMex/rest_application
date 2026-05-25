@@ -20,13 +20,13 @@ const s3 = new AWS.S3();
 const sns = new AWS.SNS();
 const dynamodb = new AWS.DynamoDB.DocumentClient();
 
-const BUCKET_NAME = 'api-escuela-fotos-22216884';
+const BUCKET_NAME = 'api-escuela-fotos-22216888';
 const SNS_TOPIC_ARN = 'arn:aws:sns:us-east-1:422086831588:NotificacionesAlumnos';
 
 const upload = multer({ storage: multer.memoryStorage() });
 
 // --- CONFIGURACIÓN DE BASE DE DATOS Y ORM ---
-const sequelize = new Sequelize('escuela-db', 'admin', 'jjiimm613', {
+const sequelize = new Sequelize('escuela-db', 'admin', 'itzitz333', {
     host: 'escuela-db.c2pamcjyiow2.us-east-1.rds.amazonaws.com',
     dialect: 'mysql' 
 });
